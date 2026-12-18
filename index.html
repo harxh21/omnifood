@@ -14,6 +14,7 @@
 <body>
 
   <header class="hero" id="top">
+    <div class="topbar">
     <nav class="navbar container">
       <a href="#top" class="navbar__logo" aria-label="Omnifood home">
         <img src="assets/images/logo.png" alt="Omnifood logo" width="120" height="120">
@@ -23,30 +24,74 @@
         <span></span><span></span><span></span>
       </label>
       <ul class="navbar__menu">
-        <li><a href="#how-it-works">Food Delivery</a></li>
+        <li><a href="#features">Food Delivery</a></li>
         <li><a href="#how-it-works">How it works</a></li>
         <li><a href="#cities">Our cities</a></li>
         <li><a href="#plans">Sign-up</a></li>
       </ul>
     </nav>
+    </div>
 
     <div class="hero__content container">
       <h1 class="hero__title">Goodbye junk food<br>Hello super healthy food</h1>
       <div class="hero__actions">
         <a href="#plans" class="btn btn--primary">I'm Hungry</a>
-        <a href="#how-it-works" class="btn btn--ghost">Show me more</a>
+        <a href="#features" class="btn btn--ghost">Show me more</a>
       </div>
     </div>
   </header>
 
   <main>
+    <section class="features" id="features">
+      <div class="container">
+        <h2 class="section-title">Hello, we are Omnifood, your new premium food delivery</h2>
+        <p class="lead" data-animate="fade-up">We're a food delivery service built for everyone who loves healthy food but has no time to cook. Fresh ingredients, expert chefs and doorstep delivery, every single day.</p>
+        <div class="features__grid">
+          <article class="feature" data-animate="fade-up">
+            <img src="assets/icons/calendar.svg" alt="" width="56" height="56">
+            <h3 class="feature__title">Up to 365 days/year</h3>
+            <p>Never cook again! We really mean that. Our subscription plans include up to 365 days of the year, even Christmas.</p>
+          </article>
+          <article class="feature" data-animate="fade-up" data-delay="120">
+            <img src="assets/icons/clock.svg" alt="" width="56" height="56">
+            <h3 class="feature__title">Ready in 20 minutes</h3>
+            <p>You're only twenty minutes away from your delicious and super healthy meal. We work with the best chefs in each town.</p>
+          </article>
+          <article class="feature" data-animate="fade-up" data-delay="240">
+            <img src="assets/icons/leaf.svg" alt="" width="56" height="56">
+            <h3 class="feature__title">100% organic</h3>
+            <p>All our vegetables are fresh, organic and local. Animals are raised without hormones or antibiotics.</p>
+          </article>
+          <article class="feature" data-animate="fade-up" data-delay="360">
+            <img src="assets/icons/dish.svg" alt="" width="56" height="56">
+            <h3 class="feature__title">Great food at any time</h3>
+            <p>We think that eating healthy should be simple. Breakfast, lunch or dinner, there is always something fresh for you.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="meals" id="meals">
+      <h2 class="visually-hidden">Our favorite meals</h2>
+      <ul class="meals__grid">
+        <li class="meal"><img src="assets/images/meal-1.jpg" alt="Garden fresh salad" width="480" height="480" loading="lazy"><span class="meal__caption">Garden Fresh Salad</span></li>
+        <li class="meal"><img src="assets/images/meal-2.jpg" alt="Tomato basil pasta" width="480" height="480" loading="lazy"><span class="meal__caption">Tomato Basil Pasta</span></li>
+        <li class="meal"><img src="assets/images/meal-3.jpg" alt="Salmon sushi rolls" width="480" height="480" loading="lazy"><span class="meal__caption">Salmon Sushi Rolls</span></li>
+        <li class="meal"><img src="assets/images/meal-4.jpg" alt="Berry smoothie bowl" width="480" height="480" loading="lazy"><span class="meal__caption">Berry Smoothie Bowl</span></li>
+        <li class="meal"><img src="assets/images/meal-5.jpg" alt="Grilled lemon fish" width="480" height="480" loading="lazy"><span class="meal__caption">Grilled Lemon Fish</span></li>
+        <li class="meal"><img src="assets/images/meal-6.jpg" alt="Creamy pumpkin soup" width="480" height="480" loading="lazy"><span class="meal__caption">Creamy Pumpkin Soup</span></li>
+        <li class="meal"><img src="assets/images/meal-7.jpg" alt="Avocado egg toast" width="480" height="480" loading="lazy"><span class="meal__caption">Avocado Egg Toast</span></li>
+        <li class="meal"><img src="assets/images/meal-8.jpg" alt="Veggie street tacos" width="480" height="480" loading="lazy"><span class="meal__caption">Veggie Street Tacos</span></li>
+      </ul>
+    </section>
+
     <section class="how" id="how-it-works">
       <div class="container how__inner">
         <h2 class="visually-hidden">How it works</h2>
-        <div class="how__phone">
+        <div class="how__phone" data-animate="fade-right">
           <img src="assets/images/phone-mockup.png" alt="Omnifood app on a smartphone" width="560" height="1060">
         </div>
-        <div class="how__content">
+        <div class="how__content" data-animate="fade-left">
           <ol class="steps">
             <li class="steps__item">
               <span class="steps__number">1</span>
@@ -77,7 +122,7 @@
       <div class="container">
         <h2 class="section-title">We're currently in these cities</h2>
         <div class="cities__grid">
-          <article class="city">
+          <article class="city" data-animate="fade-up">
             <img src="assets/images/lisbon.jpg" alt="Arco da Rua Augusta in Lisbon" width="640" height="430" loading="lazy">
             <h3 class="city__name">Lisbon</h3>
             <ul class="city__details">
@@ -86,7 +131,7 @@
               <li><img src="assets/icons/twitter.svg" alt="" width="16" height="16"><a href="#">@omnifood_li</a></li>
             </ul>
           </article>
-          <article class="city">
+          <article class="city" data-animate="fade-up" data-delay="120">
             <img src="assets/images/london.jpg" alt="Tower Bridge in London" width="640" height="430" loading="lazy">
             <h3 class="city__name">London</h3>
             <ul class="city__details">
@@ -95,7 +140,7 @@
               <li><img src="assets/icons/twitter.svg" alt="" width="16" height="16"><a href="#">@omnifood_ld</a></li>
             </ul>
           </article>
-          <article class="city">
+          <article class="city" data-animate="fade-up" data-delay="240">
             <img src="assets/images/berlin.jpg" alt="Brandenburg Gate in Berlin" width="640" height="430" loading="lazy">
             <h3 class="city__name">Berlin</h3>
             <ul class="city__details">
@@ -104,7 +149,7 @@
               <li><img src="assets/icons/twitter.svg" alt="" width="16" height="16"><a href="#">@omnifood_br</a></li>
             </ul>
           </article>
-          <article class="city">
+          <article class="city" data-animate="fade-up" data-delay="360">
             <img src="assets/images/san-francisco.jpg" alt="Golden Gate Bridge in San Francisco" width="640" height="430" loading="lazy">
             <h3 class="city__name">San-Francisco</h3>
             <ul class="city__details">
@@ -121,7 +166,7 @@
       <div class="container">
         <h2 class="section-title section-title--light">Our customer can't live without us</h2>
         <div class="testimonials__grid">
-          <figure class="quote">
+          <figure class="quote" data-animate="fade-up">
             <blockquote>
               <p>Omnifood is just awesome! I just launched a startup which leaves me with no time for cooking, so Omnifood is a life-saver. Now that I got used to it, I couldn't live without my daily meals!</p>
             </blockquote>
@@ -130,7 +175,7 @@
               <span>Alberto Duncan</span>
             </figcaption>
           </figure>
-          <figure class="quote">
+          <figure class="quote" data-animate="fade-up" data-delay="150">
             <blockquote>
               <p>Inexpensive, healthy and great-tasting meals, delivered right to my home. We have lots of food delivery here in Lisbon, but no one comes even close to Omifood. Me and my family are so in love!</p>
             </blockquote>
@@ -139,7 +184,7 @@
               <span>Joana Silva</span>
             </figcaption>
           </figure>
-          <figure class="quote">
+          <figure class="quote" data-animate="fade-up" data-delay="300">
             <blockquote>
               <p>I was looking for a quick and easy food delivery service in San Franciso. I tried a lot of them and ended up with Omnifood. Best food delivery service in the Bay Area. Keep up the great work!</p>
             </blockquote>
@@ -156,7 +201,7 @@
       <div class="container">
         <h2 class="section-title">Start eating healthy today</h2>
         <div class="plans__grid">
-          <article class="plan">
+          <article class="plan" data-animate="fade-up">
             <div class="plan__head">
               <h3 class="plan__name">Premium</h3>
               <p class="plan__price"><span>$399</span> / month</p>
@@ -170,7 +215,7 @@
             </ul>
             <a href="#" class="btn btn--primary btn--small">Sign up</a>
           </article>
-          <article class="plan">
+          <article class="plan" data-animate="fade-up" data-delay="150">
             <div class="plan__head">
               <h3 class="plan__name">Pro</h3>
               <p class="plan__price"><span>$199</span> / month</p>
@@ -184,7 +229,7 @@
             </ul>
             <a href="#" class="btn btn--ghost-dark btn--small">Sign up</a>
           </article>
-          <article class="plan">
+          <article class="plan" data-animate="fade-up" data-delay="300">
             <div class="plan__head">
               <h3 class="plan__name">Starter</h3>
               <p class="plan__price"><span>19$</span> / meal</p>
@@ -199,6 +244,45 @@
             <a href="#" class="btn btn--ghost-dark btn--small">Sign up</a>
           </article>
         </div>
+      </div>
+    </section>
+    <section class="contact" id="contact">
+      <div class="container">
+        <h2 class="section-title">We're happy to hear from you</h2>
+        <form class="form" id="contact-form" action="#" method="post" novalidate>
+          <div class="form__row">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required>
+          </div>
+          <div class="form__row">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="Your email" required>
+          </div>
+          <div class="form__row">
+            <label for="find-us">How did you find us?</label>
+            <select id="find-us" name="find-us">
+              <option value="friends" selected>Friends</option>
+              <option value="search">Search engine</option>
+              <option value="ad">Advertisement</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          <div class="form__row">
+            <label for="newsletter">Newsletter?</label>
+            <label class="form__check"><input type="checkbox" id="newsletter" name="newsletter" checked> Yes, please</label>
+          </div>
+          <div class="form__row">
+            <label for="message">Drop us a line</label>
+            <textarea id="message" name="message" rows="5" placeholder="Your message" required></textarea>
+          </div>
+          <div class="form__row form__row--submit">
+            <span></span>
+            <div>
+              <button type="submit" class="btn btn--primary">Send it!</button>
+              <p class="form__feedback" id="form-feedback" role="status" aria-live="polite"></p>
+            </div>
+          </div>
+        </form>
       </div>
     </section>
   </main>
@@ -222,5 +306,7 @@
     </div>
   </footer>
 
+  <script src="assets/js/jquery.min.js"></script>
+  <script src="assets/js/script.js"></script>
 </body>
 </html>
